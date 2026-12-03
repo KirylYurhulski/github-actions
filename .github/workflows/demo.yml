@@ -1,12 +1,17 @@
 name: Demo Workflow
 on: workflow_dispatch
 jobs:
-  print:
+  print1:
     runs-on: ubuntu-latest
     steps:
-      - name: Print to console
+      - name: Job1 - Print to console
         run: echo Hello Github Actions
-      - name: Print a few lines
+      - name: Job1 - Print a few lines
         run: |
           echo First line!
           echo Second line!
+  print2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Job2 - Print to console
+        run: ls
